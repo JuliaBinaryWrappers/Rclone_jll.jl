@@ -1,160 +1,160 @@
 [[Rclone]]
 arch = "aarch64"
-git-tree-sha1 = "c30443684603ef7be2acc6395c2fa2f0d72d009b"
+git-tree-sha1 = "a11a73a5c5a8c3cd77c1e04a9c65b83f0e2fc54e"
 os = "macos"
 
     [[Rclone.download]]
-    sha256 = "15b51c6192a43f3357cfb91983015fb2819dd70d2daa0f38eefdc1c32ce4f706"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.aarch64-apple-darwin.tar.gz"
+    sha256 = "bdad620d435ee05c087f181e07a687c7a664183579a102c337502e79588f8036"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.aarch64-apple-darwin.tar.gz"
 [[Rclone]]
 arch = "aarch64"
-git-tree-sha1 = "1c80574c016b1d8604c063235aeb810e84ec2020"
+git-tree-sha1 = "89c3e320c5640212555de5e05f49947dedf667c7"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "a0f686c59c957d935034547d8ab68782a1e82c9637140fe71da7c7bbba71af10"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.aarch64-linux-gnu.tar.gz"
+    sha256 = "7a0fdf9ccab9948a38c8aec09e8b316ea805a90d390c8e1e6be7df2e7fc9e173"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.aarch64-linux-gnu.tar.gz"
 [[Rclone]]
 arch = "aarch64"
-git-tree-sha1 = "1c80574c016b1d8604c063235aeb810e84ec2020"
+git-tree-sha1 = "89c3e320c5640212555de5e05f49947dedf667c7"
 libc = "musl"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "a0f686c59c957d935034547d8ab68782a1e82c9637140fe71da7c7bbba71af10"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.aarch64-linux-musl.tar.gz"
+    sha256 = "7a0fdf9ccab9948a38c8aec09e8b316ea805a90d390c8e1e6be7df2e7fc9e173"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.aarch64-linux-musl.tar.gz"
 [[Rclone]]
 arch = "aarch64"
-git-tree-sha1 = "bb8839345470cb7d10126508da341cc64871288a"
+git-tree-sha1 = "b0edab42a473ffd3d9ab59ded8d5a2254da9cbbf"
 os = "freebsd"
 
     [[Rclone.download]]
-    sha256 = "edf6a2ced70a27ccdea8d1e7a6ce5977f2dde473ab47bbe57c488ec7c006f3aa"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "8f6b2588e8de24bf0bdf46db11e234117a62a88fff2e1c946b7af1d90b295943"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.aarch64-unknown-freebsd.tar.gz"
 [[Rclone]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "db7cf7e34e4ed3da0737dde8bee8278db69c31ac"
+git-tree-sha1 = "a1869328638e44474f6ec9ce854e41b5d4f93b0e"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "fe0bbf7ebf2382bcafe72ab714a7337ab0355af11ad22379fc84819d34176ccd"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "86f02f7478cafa455bbbb3a5e87fb792e3eb1bbfd1512a04d77527dff902dc3b"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.armv6l-linux-gnueabihf.tar.gz"
 [[Rclone]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "db7cf7e34e4ed3da0737dde8bee8278db69c31ac"
+git-tree-sha1 = "a1869328638e44474f6ec9ce854e41b5d4f93b0e"
 libc = "musl"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "fe0bbf7ebf2382bcafe72ab714a7337ab0355af11ad22379fc84819d34176ccd"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "86f02f7478cafa455bbbb3a5e87fb792e3eb1bbfd1512a04d77527dff902dc3b"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.armv6l-linux-musleabihf.tar.gz"
 [[Rclone]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b41ee3146013492469815cc3d121c48e7248ad04"
+git-tree-sha1 = "2bad493519a25cf8bb16c2a4484d9544ba3e091d"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "59a32c418de7d085aa56591e120431dc2f62fc40895e9270b842f1e774d63f0e"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "07c9f3ba941b98bb2fd0160e86d73d6d0a400511f5bd19b68d7b5e7adf6f3eb0"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.armv7l-linux-gnueabihf.tar.gz"
 [[Rclone]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b41ee3146013492469815cc3d121c48e7248ad04"
+git-tree-sha1 = "2bad493519a25cf8bb16c2a4484d9544ba3e091d"
 libc = "musl"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "59a32c418de7d085aa56591e120431dc2f62fc40895e9270b842f1e774d63f0e"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "07c9f3ba941b98bb2fd0160e86d73d6d0a400511f5bd19b68d7b5e7adf6f3eb0"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.armv7l-linux-musleabihf.tar.gz"
 [[Rclone]]
 arch = "i686"
-git-tree-sha1 = "a5eb8ecb148b74b6d4d7e03ab90311492ad2de12"
+git-tree-sha1 = "d4316bc82e3d460cb0b6858d8fae0c532b11c8e8"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "17afdab448717aa083df015a0926d67a3c23b0530bfa9489dbc8e359d4665e3f"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.i686-linux-gnu.tar.gz"
+    sha256 = "2bf1e091a8a3a519825a4573dcafdfab1f216272cfaa8b6b075eac99626d5cbf"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.i686-linux-gnu.tar.gz"
 [[Rclone]]
 arch = "i686"
-git-tree-sha1 = "a5eb8ecb148b74b6d4d7e03ab90311492ad2de12"
+git-tree-sha1 = "d4316bc82e3d460cb0b6858d8fae0c532b11c8e8"
 libc = "musl"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "17afdab448717aa083df015a0926d67a3c23b0530bfa9489dbc8e359d4665e3f"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.i686-linux-musl.tar.gz"
+    sha256 = "2bf1e091a8a3a519825a4573dcafdfab1f216272cfaa8b6b075eac99626d5cbf"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.i686-linux-musl.tar.gz"
 [[Rclone]]
 arch = "i686"
-git-tree-sha1 = "937ee0745730efffe30d2174a57205ffea7edf1c"
+git-tree-sha1 = "e285906823a20b29edbdc1359cab176767f7cee9"
 os = "windows"
 
     [[Rclone.download]]
-    sha256 = "4179dc8ac00178c3302a88ace380e904f1d3c260baf6b371ef1e6394e81676aa"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.i686-w64-mingw32.tar.gz"
+    sha256 = "2270e75abe500a286a5ecb74742fa7eba5b8d087001a4648e24bc88124d4b81c"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.i686-w64-mingw32.tar.gz"
 [[Rclone]]
 arch = "powerpc64le"
-git-tree-sha1 = "1076b1d5f3fca588877fca96dd8d1f7aa30a65db"
+git-tree-sha1 = "174e4d9264be2752092e4b3954785b5cfb2f0fa4"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "30873dc7976d62217ff008d6e536d59ca911ff17335c07725178da28714e7931"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "b452c3208cb8f3cf8c8ffcf96e2095740d384cfed28e7200ecf831bf96b55eb2"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.powerpc64le-linux-gnu.tar.gz"
 [[Rclone]]
 arch = "riscv64"
-git-tree-sha1 = "0bdd318cfa2cdcf8e9850b5396020f5adf7163ed"
+git-tree-sha1 = "23f0cb99a525254ed20b32baad7beb2442ed3708"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "78d36e7af46adb4c14f3e94aacdab951ed87635db25bf0bc49ce75102e30372e"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.riscv64-linux-gnu.tar.gz"
+    sha256 = "ddf73be0c6b55635cf98e3ab0d7b99a00efe26a11a5b715b015350869146e254"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.riscv64-linux-gnu.tar.gz"
 [[Rclone]]
 arch = "x86_64"
-git-tree-sha1 = "22e24c8dcab73c9b7974f2006a5e73c27f1a5ec7"
+git-tree-sha1 = "92e3bbdf63cfe92d0e5427c58f12ec172f00ef44"
 os = "macos"
 
     [[Rclone.download]]
-    sha256 = "41be8db55fee45476c31d724f994e403aa6e39df9f0a7019605d829f9c7d1f28"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.x86_64-apple-darwin.tar.gz"
+    sha256 = "e478716fc4c8c557d3268ea4092fa5ba206d6786ef9a3f23d8b2da94b820876a"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.x86_64-apple-darwin.tar.gz"
 [[Rclone]]
 arch = "x86_64"
-git-tree-sha1 = "fc51237001a3b7651b295afa28687c11aa423b4c"
+git-tree-sha1 = "a13e3c6ea2a40e7f2c47eee4b1bb038b2697c52d"
 libc = "glibc"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "afea2ea438f5e92b3f3abb16c510819716dbe64db37caafd9ea53cba7dbf4ebd"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.x86_64-linux-gnu.tar.gz"
+    sha256 = "156fa3cdbf9d4fa6fdbf4c00e1ab8d8060148df79a09ecb26ee68f7e0d9ad431"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.x86_64-linux-gnu.tar.gz"
 [[Rclone]]
 arch = "x86_64"
-git-tree-sha1 = "f78607b0689f6a5ceb971fb7c81eb6b37c3e7a9f"
+git-tree-sha1 = "81c441370dfdeeee2f69ed996fa1c33210ebc670"
 libc = "musl"
 os = "linux"
 
     [[Rclone.download]]
-    sha256 = "3da7ae98a8e28893688df4a8563def670b68d52c78d48e54c002dfc6776404d5"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.x86_64-linux-musl.tar.gz"
+    sha256 = "092706371b574379c3c6f56d4fc2bed59a658bcda412ad36dcb6b9cbb592a0b5"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.x86_64-linux-musl.tar.gz"
 [[Rclone]]
 arch = "x86_64"
-git-tree-sha1 = "18661b6ac4ac088df343b3828e81e300f32ce73f"
+git-tree-sha1 = "38041fe4050196984792aa6c7a1d766e96e586c3"
 os = "freebsd"
 
     [[Rclone.download]]
-    sha256 = "c7580b7835aabb581a95decaf4bbb2bd649d345f57639d740f3fe6f6486b1e81"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "babbbc01365f0e25dd1b6ceca13319b55eb67d6a1052e8b399653898c3911004"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.x86_64-unknown-freebsd.tar.gz"
 [[Rclone]]
 arch = "x86_64"
-git-tree-sha1 = "49ab6ac5cf7082c50a0276fe767058c16014f678"
+git-tree-sha1 = "85918a91fc3090044a06ad8a96f0f3d4b500d26b"
 os = "windows"
 
     [[Rclone.download]]
-    sha256 = "7c2c35e964391ab04b5eefc39abfe4042f0e1db7d168816e006af00e6523790a"
-    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.0+0/Rclone.v1.76.0.x86_64-w64-mingw32.tar.gz"
+    sha256 = "4ca6ab8c47af1dd653f0dda3484fbb28c39b746663bc28bb7f17c88376c804b0"
+    url = "https://github.com/JuliaBinaryWrappers/Rclone_jll.jl/releases/download/Rclone-v1.76.1+0/Rclone.v1.76.1.x86_64-w64-mingw32.tar.gz"
